@@ -1,3 +1,3 @@
-- 🏠[**Home**](home)
-- 📚[**Stack**](stack)
+- [**Home**](home) 🏠
+- [**Stack**](stack) 📚
   - [자바스크립트로 스택 구현하기](Implementation-Stack-with-Javascript)
