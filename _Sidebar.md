@@ -1,3 +1,3 @@
-- [Home](home)
-- [Stack](stack)
-  - [자바스크립트로 스택구현](stack-js-implementation)
+- [**Home**](home)
+- [**Stack**](stack)
+  - [자바스크립트로 스택구현](Implementation-Stack-with-Javascript)
