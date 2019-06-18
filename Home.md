@@ -9,3 +9,26 @@
 
 ### 히스토리
 - `2019.06.11` : 스터디 계획 수립
+
+
+### 자바스크립트(nodejs)입출력
+
+#### 예시
+
+**./dev/stdin 파일**
+
+```
+3
+1 0
+5
+4 2
+1 2 3 4
+6 0
+1 1 9 1 1 1
+```
+
+```js
+var fs = require('fs');
+var input = fs.readFileSync('./stdin').toString().trim().split('\n');
+console.log(input);
+```
